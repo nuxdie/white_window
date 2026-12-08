@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/nuxdie/code-exp-02/actions/workflows/quality.yml"><img src="https://github.com/nuxdie/code-exp-02/actions/workflows/quality.yml/badge.svg" alt="Quality checks"></a>
+  <a href="https://github.com/nuxdie/white_window/actions/workflows/quality.yml"><img src="https://github.com/nuxdie/white_window/actions/workflows/quality.yml/badge.svg" alt="Quality checks"></a>
   <img src="https://img.shields.io/badge/C%2B%2B-23-74c7ec?style=flat-square&labelColor=1b2028" alt="C++23">
   <img src="https://img.shields.io/badge/Linux-X11-a6e3a1?style=flat-square&labelColor=1b2028" alt="Linux with X11">
   <img src="https://img.shields.io/badge/OpenGL-3.3-f9c88a?style=flat-square&labelColor=1b2028" alt="OpenGL 3.3">
@@ -28,7 +28,7 @@ Source Canvas is an experimental native Linux workspace that turns a source tree
 
 Image files appear as preview cards alongside source. PNG, JPEG, SVG, GIF, BMP, TIFF, ICO and WebP extensions are recognized; decoding depends on installed GdkPixbuf loaders. Previews preserve transparency and aspect ratio, fit within 640 canvas units, and reload when edited. Animated images show a still frame. Invalid or unsupported images show an error card.
 
-The repository is named `code-exp-02`; the executable is currently called `white_window`.
+The repository and executable are named `white_window`.
 
 Live agent edits appear on the canvas as colored figures that fly from their conversation cards to the changed lines. Each conversation keeps a stable color; a brief beam and fading line highlight show each touch, including edits inside folded code. This uses successful live file-change events; shell-only writes without file-change events have no attributed figure. Animations fade out and stop when idle.
 
@@ -68,8 +68,8 @@ The current target is **Linux with an X11 display and OpenGL 3.3 or newer**. Mes
 ### 1. Clone the project
 
 ```bash
-git clone https://github.com/nuxdie/code-exp-02.git
-cd code-exp-02
+git clone https://github.com/nuxdie/white_window.git
+cd white_window
 ```
 
 ### 2. Install dependencies
